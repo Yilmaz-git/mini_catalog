@@ -1,0 +1,117 @@
+{
+  "status": "success",
+  "products": [
+    {
+      "id": 1,
+      "name": "AirPods Pro (2nd Gen)",
+      "tagline": "Adaptive audio.",
+      "description": "Active noise cancellation and transparency mode in one case. Adaptive audio automatically tunes your listening experience to the sounds around you. The charging case gives you all-day use.",
+      "price": 249,
+      "category": "Audio",
+      "image": "assets/images/airpods_pro.png",
+      "specs": [
+        { "label": "Battery", "value": "6 hours" },
+        { "label": "Noise", "value": "Active cancellation" },
+        { "label": "Connection", "value": "Bluetooth 5.3" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "AirPods Max",
+      "tagline": "Focused sound.",
+      "description": "High-fidelity sound in an over-ear design. The knit mesh headband and memory foam ear cushions stay comfortable even during long listening sessions.",
+      "price": 549,
+      "category": "Audio",
+      "image": "assets/images/airpods_max.png",
+      "specs": [
+        { "label": "Battery", "value": "20 hours" },
+        { "label": "Type", "value": "Over-ear" },
+        { "label": "Colors", "value": "5 colors" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "HomePod",
+      "tagline": "Deep sound.",
+      "description": "Rich, deep sound that fills the room. It senses the acoustics of the room it is in and adjusts the sound to match. It can also control your smart home devices.",
+      "price": 299,
+      "category": "Audio",
+      "image": "assets/images/homepod.png",
+      "specs": [
+        { "label": "Height", "value": "6.6 in" },
+        { "label": "Sound", "value": "360 degrees" },
+        { "label": "Colors", "value": "2 colors" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "HomePod mini",
+      "tagline": "Colorful.",
+      "description": "Surprisingly big sound for its size. At just 3.3 inches tall, it fills the entire room with 360-degree audio. Pair several speakers to play music all around your home.",
+      "price": 99,
+      "category": "Audio",
+      "image": "assets/images/homepod_mini.png",
+      "specs": [
+        { "label": "Size", "value": "3.3 in" },
+        { "label": "Sound", "value": "360 degrees" },
+        { "label": "Colors", "value": "5 colors" }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "iPhone 15 Pro",
+      "tagline": "Titanium. Powerful. Light.",
+      "description": "The titanium body is both durable and light. The advanced camera system takes sharp photos even at night. The new-generation chip delivers high performance in games and apps.",
+      "price": 999,
+      "category": "Phone",
+      "image": "assets/images/iphone_15_pro.png",
+      "specs": [
+        { "label": "Display", "value": "6.1 in" },
+        { "label": "Camera", "value": "48 MP" },
+        { "label": "Body", "value": "Titanium" }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "MacBook Pro 14\"",
+      "tagline": "Built for pros.",
+      "description": "A high-performance chip and long battery life make it ideal for software development, video editing and design work. The bright display shows colors vividly and accurately.",
+      "price": 1599,
+      "category": "Laptop",
+      "image": "assets/images/macbook_pro_14.png",
+      "specs": [
+        { "label": "Display", "value": "14.2 in" },
+        { "label": "Memory", "value": "16 GB" },
+        { "label": "Battery", "value": "18 hours" }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "iPad Air",
+      "tagline": "Light. Bright. Powerful.",
+      "description": "Thin and light enough to take anywhere. Pencil support makes it great for taking notes, drawing and studying. The vivid display is also perfect for watching movies.",
+      "price": 599,
+      "category": "Tablet",
+      "image": "assets/images/ipad_air.png",
+      "specs": [
+        { "label": "Display", "value": "10.9 in" },
+        { "label": "Weight", "value": "1 lb" },
+        { "label": "Pencil", "value": "Supported" }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Apple Watch Series 9",
+      "tagline": "Smarter. Brighter.",
+      "description": "Tracks your daily activity, workouts and sleep. The bright display is easy to read even in direct sunlight. See your notifications without taking out your phone.",
+      "price": 399,
+      "category": "Watch",
+      "image": "assets/images/apple_watch.png",
+      "specs": [
+        { "label": "Case", "value": "45 mm" },
+        { "label": "Battery", "value": "18 hours" },
+        { "label": "Water resistance", "value": "50 m" }
+      ]
+    }
+  ]
+}
